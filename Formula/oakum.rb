@@ -1,25 +1,25 @@
 class Oakum < Formula
   desc "A polyglot release tool that derives dependent version bumps from the dependency graph"
   homepage "https://github.com/oakoss/oakum"
-  version "0.14.1"
+  version "0.15.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/oakoss/oakum/releases/download/v0.14.1/oakum-aarch64-apple-darwin.tar.xz"
-      sha256 "7607958d06627f694036c67a58db856a98b335dfbc693668ae991d29b7290535"
+      url "https://github.com/oakoss/oakum/releases/download/v0.15.0/oakum-aarch64-apple-darwin.tar.xz"
+      sha256 "721a4ada81577e2830b31f3720705e2e60ea719c0cd00fbf2a26dfabe4f5d3a2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/oakoss/oakum/releases/download/v0.14.1/oakum-x86_64-apple-darwin.tar.xz"
-      sha256 "0f348adca8b7056dad23387be4ac9d635ecc3b5e8906c5cbbb199f42816cc53a"
+      url "https://github.com/oakoss/oakum/releases/download/v0.15.0/oakum-x86_64-apple-darwin.tar.xz"
+      sha256 "ff5a54ce65c8e97db4bf23f38d5fb3051e31962a62e9c0c01eb414dfedbf2ac9"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/oakoss/oakum/releases/download/v0.14.1/oakum-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "6e37af5813a12146886188b63105cf4160a814254799a716c3812d92179e6eb2"
+      url "https://github.com/oakoss/oakum/releases/download/v0.15.0/oakum-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "1865979e2764bde8c5dc5c06ff192b72a763f224ebbca2f1fb4c1786073f5f9e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/oakoss/oakum/releases/download/v0.14.1/oakum-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "445d8d06f6a59f9d752531db7d28918d63b444ea47061460a8bdf6bf99e43031"
+      url "https://github.com/oakoss/oakum/releases/download/v0.15.0/oakum-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3fbaba295474ebd7681228697039d90d7afb4a2b87a36a22e4321e396b9f48d8"
     end
   end
   license "MIT"
