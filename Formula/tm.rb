@@ -1,25 +1,25 @@
 class Tm < Formula
   desc "A local-first issue tracker for one human and their AI agents"
   homepage "https://github.com/oakoss/tm"
-  version "0.6.0"
+  version "0.7.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/oakoss/tm/releases/download/v0.6.0/tm-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "126e5576fd03b86294ad5ef7a015beefd25d073635a978cc6336f05909b5907e"
+      url "https://github.com/oakoss/tm/releases/download/v0.7.0/tm-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "96dc36d81a7cc57a4ca5d34d059c75d9c30f1261e5fe1ef8b310e4eec472f04e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/oakoss/tm/releases/download/v0.6.0/tm-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "353534f19fdf010450153441fef85902a1961042ab897e24ed20084a1f0782eb"
+      url "https://github.com/oakoss/tm/releases/download/v0.7.0/tm-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "d52c15cb8463425a47b9e992411e2b169abb4121d103e607ebbf40804eef49c7"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/oakoss/tm/releases/download/v0.6.0/tm-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ed28277b008971a6483c0fbc240178c2f63d5a7419e52dcac6846c52acd5d573"
+      url "https://github.com/oakoss/tm/releases/download/v0.7.0/tm-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "27edf5d4f90c8b4520885deecbfb190ba9545bbf3e1717488d3f929d6d35a4f5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/oakoss/tm/releases/download/v0.6.0/tm-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "d9d5fb1f8860ff91474dae4d96779de2c7f6b2d001841bfcaec64ba1766d61f2"
+      url "https://github.com/oakoss/tm/releases/download/v0.7.0/tm-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "378e32f46e477ac0b4b418604e62ba43578a546672f096915234aaceabf2c94e"
     end
   end
   license "MIT"
